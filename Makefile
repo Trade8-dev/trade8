@@ -99,8 +99,6 @@ BINARY_DIR = $(if $(RELEASE),release,debug)
 CLI_BIN := $(firstword $(wildcard $(CLI_DIR)/target/$(BINARY_DIR)/sentin8-cli))
 CLI_RUN = $(if $(CLI_BIN),$(CLI_BIN),cargo run --quiet --manifest-path $(CLI_DIR)/Cargo.toml --bin sentin8-cli --)
 SPACE := $(empty) $(empty)
-PREFIX_DIRS := $(wildcard $(PLATFORM)/sentin8-*/target/$(BINARY_DIR)) $(wildcard */target/$(BINARY_DIR))
-PREFIX := $(subst $(SPACE),:,$(strip $(PREFIX_DIRS:%=%)))
 
 define group_rundir
 export SENTIN8_RUN_DIR="$(TREE_ROOT)/.run"; \
@@ -110,7 +108,6 @@ endef
 
 start: ## Start THIS group: platform base + trade8 (STARTSCOPE-1; captain boots scoped or joins live)
 	@test -f $(ROOT_ENV) || { echo "ERROR: no $(ROOT_ENV) — copy .env.example" >&2; exit 1; }
-	@export SENTIN8_CAPTAIN_BINARY_PREFIX="$(PREFIX)"; \
 	export SENTIN8_PG_POOL_MAX=$${SENTIN8_PG_POOL_MAX:-8}; \
 	set -a; . $(ROOT_ENV); set +a; \
 	$(group_rundir); \
