@@ -39,7 +39,7 @@ venue-side matching/clearing (exchange8, a sibling vertical).
 ```mermaid
 graph TD
     TRADER[Trader / manager] --> APP[etrader trader app]
-    ADMIN[Catalog / risk / ops admin] --> DASH[sentin8:dash RFW pages]
+    ADMIN[Catalog / risk / ops admin] --> DASH[sentin8:dash SDUI pages]
     subgraph trade8[trade8 vertical - this workspace]
         APP -- "BFF-only transport" --> BFF[sentin8:bff]
         BFF -- "/proxy/trade8/v1/*, SSE, WS" --> SERVICES[the six services]
@@ -288,7 +288,7 @@ Shield-gated (`sentin8-policy`, live-resolved roles; the JWT scope is a
 pre-filter, never the decision). Per-service inventories live in
 `services/*/DESIGN.md` §4; the vertical surface:
 
-| Service | Public routes (method×path) | Admin (RFW `GET /v1/admin/ui/{page}`) |
+| Service | Public routes (method×path) | Admin (SDUI `GET /v1/admin/ui/{page}`) |
 |---|---|---|
 | Desk | `POST/GET /v1/orders`, `GET/DELETE /v1/orders/{id}`, `POST /v1/orders/{id}/replace`, `POST /v1/orders/batch`, `POST /v1/positions/flatten`, `GET/POST /v1/session`, `GET /v1/symbols`, `GET/POST /v1/borrow`, `GET /ws` | overview, orders, symbols, markets, destinations, offices, borrow, session |
 | Risk | `POST /v1/authorize` (M2M-only), `GET/POST /v1/limits`, `GET/POST /v1/trader-state` | limits, traders, restrictions, levels, exposure |
@@ -299,7 +299,7 @@ pre-filter, never the decision). Per-service inventories live in
 
 Every service also mounts the shared Shield policy-admin block
 (`/v1/admin/policy-sets`, `/v1/admin/relations`, `/v1/admin/attributes`),
-`GET /v1/health`, and RFW POST-alias data endpoints.
+`GET /v1/health`, and SDUI POST-alias data endpoints.
 
 ### Event vocabulary (`trade8::contracts::events`)
 

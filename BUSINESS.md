@@ -41,7 +41,7 @@
 | Day P&L: positions, realized/unrealized, fees, LFT, office roll-ups | Trade8:Pnl | `services/pnl/BUSINESS.md` |
 | Overnight carry + reconciliation (mismatches surfaced, never silent) | Trade8:Pnl (+Desk) | `services/pnl/BUSINESS.md` |
 | Trading keyboard (F-key chain), ladder/tape/charts, P&L board | etrader app | `apps/etrader/BUSINESS.md` |
-| Admin workspaces (catalog, risk, sessions, feeds, bars, overnight) | all services via Dash RFW | per-service BUSINESS.md |
+| Admin workspaces (catalog, risk, sessions, feeds, bars, overnight) | all services via Dash SDUI | per-service BUSINESS.md |
 
 ### What the vertical does NOT own (business boundary)
 

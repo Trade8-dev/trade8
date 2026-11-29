@@ -13,7 +13,7 @@ distribution, and broker connectivity (FIX 4.2/4.4, OUCH 3.1) for
 proprietary desks and introducing brokers.
 
 Built as Rust services on the Sentin8 platform, with a Flutter trader
-app (`etrader`) and Dash RFW admin pages.
+app (`etrader`) and Dash SDUI admin pages.
 
 ## Services
 
