@@ -3,7 +3,6 @@
 > Secure Post-Quantum-Safe Trading Platform That Heals and Scales Itself.
 
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
-[![Built with Rust](https://img.shields.io/badge/Built%20with-Rust-orange.svg)](https://www.rust-lang.org/)
 [![Docs](https://img.shields.io/badge/docs/read-3aa757.svg)](https://trade8.dev/docs/services/listing)
 [![Website](https://img.shields.io/badge/website-trade8.dev-1a73e8.svg)](https://trade8.dev)
 
@@ -12,7 +11,7 @@ multi-tenant order management, pre-trade risk, day P&L, market-data
 distribution, and broker connectivity (FIX 4.2/4.4, OUCH 3.1) for
 proprietary desks and introducing brokers.
 
-Built as Rust services on the Sentin8 platform, with a Flutter trader
+Built as services on the Sentin8 platform, with a Flutter trader
 app (`etrader`) and Dash SDUI admin pages.
 
 ## Services
