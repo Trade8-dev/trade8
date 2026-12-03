@@ -1,6 +1,6 @@
 # Trade8 - Vertical Business Requirements & Functionality
 
-> Secure Post-Quantum-Safe Trading Platform That Heals and Scales Itself.
+> Autonomous, Quantum-Safe, Ultra-Low-Latency Capital Markets Trading
 
 > Audience: product owners, business analysts, and anyone evaluating what
 > the **trade8 vertical does for the business** as a whole. For architecture
