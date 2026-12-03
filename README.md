@@ -99,7 +99,7 @@ Flutter app. See `BACKLOG.md` for open stories.
 
 ## Website
 
-The public website at **trade8.dev** lives in the sibling
+The public website at **[trade8.dev](https://trade8.dev)** lives in the sibling
 `trade8-site` repo - Docusaurus v3 on `@sentin8/site-engine`, with
 product/app/SDK pages and a Reference section harvested at build time
 from these repositories (program design:
