@@ -10,7 +10,7 @@
 
 - Domain unit: **vertical**. GitHub org: `Trade8-dev`.
 - Group version: `VERSION` = `1.0.0`.
-- Platform facade: `sentin8` git tag `sdk-v1.1.5`. Group facade: `trade8-sdk`,
+- Platform facade: `sentin8` git tag `sdk-v1.0.6`. Group facade: `trade8-sdk`,
   current tag `trade8-v1.0.1`.
 - Registry: `catalog.json` (group root).
 
@@ -30,7 +30,7 @@
 - Compile only via make targets; stamped builds; group builds run
   `SQLX_OFFLINE=true`; regenerate caches with a repo's `sqlx-prepare`
   after SQL changes.
-- Dependencies: `sentin8` git tag `sdk-v1.1.5`, `trade8` git tag
+- Dependencies: `sentin8` git tag `sdk-v1.0.6`, `trade8` git tag
   `trade8-v1.0.1` - tags only.
 
 ## Registration contract
