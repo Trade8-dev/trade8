@@ -11,7 +11,7 @@
 .idea/
 .vscode/
 
-# Scratch (AGENTS.md: temp files live under .tmp/)
+# Tool-owned runtime state (e2e fixtures, CLI homes; agent scratch lives under /tmp/)
 /.tmp/
 
 # Local org-repo clone (never commit)
