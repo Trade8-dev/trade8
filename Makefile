@@ -48,9 +48,9 @@ test: ## Run the SDK facade tests + per-service suites
 	@for s in $(SERVICES); do (cd trade8-$$s && $(call stamp_env,trade8-$$s) $(CARGO) test) || true; done
 
 # clean — every child repo's own clean (cargo/flutter target/ + their
-# local .run .run/logs .tmp). Tree-level .run/.tmp are tree-root-owned;
+# local logs tmp). Tree-level .run/.tmp are tree-root-owned;
 # this group's clean leaves them alone (the ROOT `make clean` owns them).
-clean: ## Clean every child repo (target/, build artifacts, local .run/.tmp)
+clean: ## Clean every child repo (target/, build artifacts, local logs/tmp)
 	@for d in $$(ls -d trade8-*/ 2>/dev/null); do \
 		[ -f "$$d/Makefile" ] || continue; \
 		echo "==> clean: $$d"; \
@@ -102,9 +102,9 @@ SPACE := $(empty) $(empty)
 COMMA := ,
 
 define group_rundir
-export SENTIN8_RUN_DIR="$(TREE_ROOT)/.run"; \
-export SENTIN8_LOG_DIR="$(TREE_ROOT)/.run/logs"; \
-export SENTIN8_CAPTAIN_SOCK="$(TREE_ROOT)/.run/captain.sock"
+export SENTIN8_RUN_DIR="$(if $(XDG_RUNTIME_DIR),$(XDG_RUNTIME_DIR)/sentin8,$(TREE_ROOT)/tmp/sentin8)"; \
+export SENTIN8_LOG_DIR="$(TREE_ROOT)/logs"; \
+export SENTIN8_CAPTAIN_SOCK="$(SENTIN8_RUN_DIR)/captain.sock"
 endef
 
 start: ## Start THIS group: platform base + trade8 (STARTSCOPE-1; captain boots scoped or joins live)
